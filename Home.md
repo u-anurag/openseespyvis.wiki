@@ -13,7 +13,7 @@ To create and save an output database,
 
 `createODB("Model","LoadCase", Nmodes=0, deltaT=0.0, monitorEleTags=[], monitorEleType="twoNodeLink", numSections=1, monitorGroupName="GroupName", monitorOutput="deformations", dofs=[])`
 
-## 2. plot_deformedShape()
+## 2. plot_deformedshape()
 
 Plot beam and column hinges modeled as twoNodeLink elements, monitor the damage states,
 
